@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23T06:14:33.660Z",
+  "lastUpdated": "2026-11-30T06:14:57.844Z",
   "projects": {
     "awesome-policy-tools": {
       "id": "awesome-policy-tools",
@@ -416,6 +416,17 @@
             "allTime": 0
           },
           "commits": []
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 0,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": []
         }
       ],
       "repos": [
@@ -560,6 +571,12 @@
               "stars": 0,
               "forks": 0,
               "commits": []
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 0,
+              "forks": 0,
+              "commits": []
             }
           ]
         }
@@ -606,9 +623,9 @@
           }
         ],
         "downloads": {
-          "monthly": 255,
-          "yearly": 2101,
-          "allTime": 2101
+          "monthly": 308,
+          "yearly": 2251,
+          "allTime": 2251
         },
         "activity": {
           "total": 362,
@@ -1588,6 +1605,42 @@
               "count": 8
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 5,
+          "forks": 0,
+          "downloads": {
+            "monthly": 308,
+            "yearly": 2251,
+            "allTime": 2251
+          },
+          "commits": [
+            {
+              "year": 2021,
+              "count": 2
+            },
+            {
+              "year": 2022,
+              "count": 169
+            },
+            {
+              "year": 2023,
+              "count": 45
+            },
+            {
+              "year": 2024,
+              "count": 69
+            },
+            {
+              "year": 2025,
+              "count": 69
+            },
+            {
+              "year": 2026,
+              "count": 8
+            }
+          ]
         }
       ],
       "repos": [
@@ -2304,6 +2357,37 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 5,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2021,
+                  "count": 2
+                },
+                {
+                  "year": 2022,
+                  "count": 169
+                },
+                {
+                  "year": 2023,
+                  "count": 45
+                },
+                {
+                  "year": 2024,
+                  "count": 69
+                },
+                {
+                  "year": 2025,
+                  "count": 69
+                },
+                {
+                  "year": 2026,
+                  "count": 8
+                }
+              ]
+            },
+            {
+              "date": "2026-11-30",
               "stars": 5,
               "forks": 0,
               "commits": [
@@ -3451,6 +3535,42 @@
               "count": 18
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 12,
+          "forks": 1,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2019,
+              "count": 4
+            },
+            {
+              "year": 2020,
+              "count": 22
+            },
+            {
+              "year": 2021,
+              "count": 9
+            },
+            {
+              "year": 2022,
+              "count": 29
+            },
+            {
+              "year": 2023,
+              "count": 22
+            },
+            {
+              "year": 2024,
+              "count": 18
+            }
+          ]
         }
       ],
       "repos": [
@@ -4259,6 +4379,37 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 12,
+              "forks": 1,
+              "commits": [
+                {
+                  "year": 2019,
+                  "count": 4
+                },
+                {
+                  "year": 2020,
+                  "count": 22
+                },
+                {
+                  "year": 2021,
+                  "count": 9
+                },
+                {
+                  "year": 2022,
+                  "count": 29
+                },
+                {
+                  "year": 2023,
+                  "count": 22
+                },
+                {
+                  "year": 2024,
+                  "count": 18
+                }
+              ]
+            },
+            {
+              "date": "2026-11-30",
               "stars": 12,
               "forks": 1,
               "commits": [
@@ -5603,6 +5754,54 @@
               "count": 16
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 29,
+          "forks": 5,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2018,
+              "count": 4
+            },
+            {
+              "year": 2019,
+              "count": 5
+            },
+            {
+              "year": 2020,
+              "count": 206
+            },
+            {
+              "year": 2021,
+              "count": 523
+            },
+            {
+              "year": 2022,
+              "count": 214
+            },
+            {
+              "year": 2023,
+              "count": 338
+            },
+            {
+              "year": 2024,
+              "count": 34
+            },
+            {
+              "year": 2025,
+              "count": 23
+            },
+            {
+              "year": 2026,
+              "count": 16
+            }
+          ]
         }
       ],
       "repos": [
@@ -6635,6 +6834,49 @@
                   "count": 16
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 29,
+              "forks": 5,
+              "commits": [
+                {
+                  "year": 2018,
+                  "count": 4
+                },
+                {
+                  "year": 2019,
+                  "count": 5
+                },
+                {
+                  "year": 2020,
+                  "count": 206
+                },
+                {
+                  "year": 2021,
+                  "count": 523
+                },
+                {
+                  "year": 2022,
+                  "count": 214
+                },
+                {
+                  "year": 2023,
+                  "count": 338
+                },
+                {
+                  "year": 2024,
+                  "count": 34
+                },
+                {
+                  "year": 2025,
+                  "count": 23
+                },
+                {
+                  "year": 2026,
+                  "count": 16
+                }
+              ]
             }
           ]
         }
@@ -7158,6 +7400,22 @@
               "count": 4
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 0,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2025,
+              "count": 4
+            }
+          ]
         }
       ],
       "repos": [
@@ -7390,6 +7648,17 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 0,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2025,
+                  "count": 4
+                }
+              ]
+            },
+            {
+              "date": "2026-11-30",
               "stars": 0,
               "forks": 0,
               "commits": [
@@ -7871,6 +8140,22 @@
               "count": 12
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 2,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2026,
+              "count": 12
+            }
+          ]
         }
       ],
       "repos": [
@@ -8053,6 +8338,17 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 2,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2026,
+                  "count": 12
+                }
+              ]
+            },
+            {
+              "date": "2026-11-30",
               "stars": 2,
               "forks": 0,
               "commits": [
@@ -9328,6 +9624,50 @@
               "count": 1
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 10,
+          "forks": 2,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2018,
+              "count": 95
+            },
+            {
+              "year": 2019,
+              "count": 10
+            },
+            {
+              "year": 2020,
+              "count": 137
+            },
+            {
+              "year": 2021,
+              "count": 368
+            },
+            {
+              "year": 2022,
+              "count": 114
+            },
+            {
+              "year": 2023,
+              "count": 11
+            },
+            {
+              "year": 2024,
+              "count": 18
+            },
+            {
+              "year": 2025,
+              "count": 1
+            }
+          ]
         }
       ],
       "repos": [
@@ -10312,6 +10652,45 @@
                   "count": 1
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 10,
+              "forks": 2,
+              "commits": [
+                {
+                  "year": 2018,
+                  "count": 95
+                },
+                {
+                  "year": 2019,
+                  "count": 10
+                },
+                {
+                  "year": 2020,
+                  "count": 137
+                },
+                {
+                  "year": 2021,
+                  "count": 368
+                },
+                {
+                  "year": 2022,
+                  "count": 114
+                },
+                {
+                  "year": 2023,
+                  "count": 11
+                },
+                {
+                  "year": 2024,
+                  "count": 18
+                },
+                {
+                  "year": 2025,
+                  "count": 1
+                }
+              ]
             }
           ]
         }
@@ -10328,7 +10707,7 @@
       "id": "diu",
       "github": "https://github.com/yowainwright/diu",
       "current": {
-        "stars": 1,
+        "stars": 3,
         "forks": 0,
         "commits": [
           {
@@ -10903,13 +11282,33 @@
               "count": 213
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 3,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2025,
+              "count": 3
+            },
+            {
+              "year": 2026,
+              "count": 213
+            }
+          ]
         }
       ],
       "repos": [
         {
           "repoPath": "yowainwright/diu",
           "current": {
-            "stars": 1,
+            "stars": 3,
             "forks": 0,
             "commits": [
               {
@@ -11200,6 +11599,21 @@
             {
               "date": "2026-11-23",
               "stars": 1,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2025,
+                  "count": 3
+                },
+                {
+                  "year": 2026,
+                  "count": 213
+                }
+              ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 3,
               "forks": 0,
               "commits": [
                 {
@@ -11750,6 +12164,22 @@
               "count": 15
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 2,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2025,
+              "count": 15
+            }
+          ]
         }
       ],
       "repos": [
@@ -11998,6 +12428,17 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 2,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2025,
+                  "count": 15
+                }
+              ]
+            },
+            {
+              "date": "2026-11-30",
               "stars": 2,
               "forks": 0,
               "commits": [
@@ -12769,6 +13210,30 @@
               "count": 1
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 3,
+          "forks": 1,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2023,
+              "count": 137
+            },
+            {
+              "year": 2024,
+              "count": 92
+            },
+            {
+              "year": 2025,
+              "count": 1
+            }
+          ]
         }
       ],
       "repos": [
@@ -13249,6 +13714,25 @@
                   "count": 1
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 3,
+              "forks": 1,
+              "commits": [
+                {
+                  "year": 2023,
+                  "count": 137
+                },
+                {
+                  "year": 2024,
+                  "count": 92
+                },
+                {
+                  "year": 2025,
+                  "count": 1
+                }
+              ]
             }
           ]
         }
@@ -13557,7 +14041,7 @@
             }
           ]
         },
-        "openIssues": 15,
+        "openIssues": 14,
         "contributors": 26,
         "bundleSize": 0
       },
@@ -14577,6 +15061,54 @@
               "count": 1
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 78,
+          "forks": 27,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2018,
+              "count": 23
+            },
+            {
+              "year": 2019,
+              "count": 44
+            },
+            {
+              "year": 2020,
+              "count": 48
+            },
+            {
+              "year": 2021,
+              "count": 26
+            },
+            {
+              "year": 2022,
+              "count": 17
+            },
+            {
+              "year": 2023,
+              "count": 206
+            },
+            {
+              "year": 2024,
+              "count": 19
+            },
+            {
+              "year": 2025,
+              "count": 25
+            },
+            {
+              "year": 2026,
+              "count": 1
+            }
+          ]
         }
       ],
       "repos": [
@@ -15030,6 +15562,25 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 12,
+              "forks": 3,
+              "commits": [
+                {
+                  "year": 2023,
+                  "count": 152
+                },
+                {
+                  "year": 2024,
+                  "count": 11
+                },
+                {
+                  "year": 2025,
+                  "count": 1
+                }
+              ]
+            },
+            {
+              "date": "2026-11-30",
               "stars": 12,
               "forks": 3,
               "commits": [
@@ -16070,6 +16621,49 @@
                   "count": 1
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 14,
+              "forks": 18,
+              "commits": [
+                {
+                  "year": 2018,
+                  "count": 23
+                },
+                {
+                  "year": 2019,
+                  "count": 44
+                },
+                {
+                  "year": 2020,
+                  "count": 48
+                },
+                {
+                  "year": 2021,
+                  "count": 26
+                },
+                {
+                  "year": 2022,
+                  "count": 17
+                },
+                {
+                  "year": 2023,
+                  "count": 54
+                },
+                {
+                  "year": 2024,
+                  "count": 8
+                },
+                {
+                  "year": 2025,
+                  "count": 24
+                },
+                {
+                  "year": 2026,
+                  "count": 1
+                }
+              ]
             }
           ]
         },
@@ -16202,6 +16796,12 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 52,
+              "forks": 6,
+              "commits": []
+            },
+            {
+              "date": "2026-11-30",
               "stars": 52,
               "forks": 6,
               "commits": []
@@ -16623,6 +17223,17 @@
             "allTime": 0
           },
           "commits": []
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 10,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": []
         }
       ],
       "repos": [
@@ -16755,6 +17366,12 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 10,
+              "forks": 0,
+              "commits": []
+            },
+            {
+              "date": "2026-11-30",
               "stars": 10,
               "forks": 0,
               "commits": []
@@ -17176,6 +17793,17 @@
             "allTime": 0
           },
           "commits": []
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 5,
+          "forks": 2,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": []
         }
       ],
       "repos": [
@@ -17308,6 +17936,12 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 5,
+              "forks": 2,
+              "commits": []
+            },
+            {
+              "date": "2026-11-30",
               "stars": 5,
               "forks": 2,
               "commits": []
@@ -17796,6 +18430,22 @@
               "count": 31
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 8,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2026,
+              "count": 31
+            }
+          ]
         }
       ],
       "repos": [
@@ -17998,6 +18648,17 @@
                   "count": 31
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 8,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2026,
+                  "count": 31
+                }
+              ]
             }
           ]
         }
@@ -18015,7 +18676,7 @@
       "github": "https://github.com/yowainwright/codependence",
       "npm": "https://www.npmjs.com/package/codependence",
       "current": {
-        "stars": 39,
+        "stars": 54,
         "forks": 0,
         "commits": [
           {
@@ -18036,16 +18697,16 @@
           },
           {
             "year": 2026,
-            "count": 172
+            "count": 175
           }
         ],
         "downloads": {
-          "monthly": 62502,
-          "yearly": 389630,
-          "allTime": 389630
+          "monthly": 58791,
+          "yearly": 403226,
+          "allTime": 403226
         },
         "activity": {
-          "total": 695,
+          "total": 698,
           "years": [
             {
               "year": 2022,
@@ -18065,7 +18726,7 @@
             },
             {
               "year": 2026,
-              "count": 172
+              "count": 175
             }
           ],
           "months": [
@@ -18247,7 +18908,7 @@
             },
             {
               "month": "2026-11",
-              "commits": 5
+              "commits": 8
             }
           ]
         },
@@ -19018,13 +19679,45 @@
               "count": 172
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 54,
+          "forks": 0,
+          "downloads": {
+            "monthly": 58791,
+            "yearly": 403226,
+            "allTime": 403226
+          },
+          "commits": [
+            {
+              "year": 2022,
+              "count": 194
+            },
+            {
+              "year": 2023,
+              "count": 87
+            },
+            {
+              "year": 2024,
+              "count": 111
+            },
+            {
+              "year": 2025,
+              "count": 131
+            },
+            {
+              "year": 2026,
+              "count": 175
+            }
+          ]
         }
       ],
       "repos": [
         {
           "repoPath": "yowainwright/codependence",
           "current": {
-            "stars": 39,
+            "stars": 54,
             "forks": 0,
             "commits": [
               {
@@ -19045,11 +19738,11 @@
               },
               {
                 "year": 2026,
-                "count": 172
+                "count": 175
               }
             ],
             "activity": {
-              "total": 695,
+              "total": 698,
               "years": [
                 {
                   "year": 2022,
@@ -19069,7 +19762,7 @@
                 },
                 {
                   "year": 2026,
-                  "count": 172
+                  "count": 175
                 }
               ],
               "months": [
@@ -19251,7 +19944,7 @@
                 },
                 {
                   "month": "2026-11",
-                  "commits": 5
+                  "commits": 8
                 }
               ]
             }
@@ -19754,13 +20447,40 @@
                   "count": 172
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 54,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2022,
+                  "count": 194
+                },
+                {
+                  "year": 2023,
+                  "count": 87
+                },
+                {
+                  "year": 2024,
+                  "count": 111
+                },
+                {
+                  "year": 2025,
+                  "count": 131
+                },
+                {
+                  "year": 2026,
+                  "count": 175
+                }
+              ]
             }
           ]
         }
       ],
       "grade": {
-        "score": 66,
-        "stars": 4,
+        "score": 67,
+        "stars": 5,
         "monthlyDownloads": 100,
         "monthlyActivity": 100,
         "commits": 100
@@ -20925,6 +21645,46 @@
               "count": 1
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 4,
+          "forks": 1,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2019,
+              "count": 3
+            },
+            {
+              "year": 2020,
+              "count": 75
+            },
+            {
+              "year": 2021,
+              "count": 112
+            },
+            {
+              "year": 2022,
+              "count": 56
+            },
+            {
+              "year": 2023,
+              "count": 95
+            },
+            {
+              "year": 2024,
+              "count": 18
+            },
+            {
+              "year": 2025,
+              "count": 1
+            }
+          ]
         }
       ],
       "repos": [
@@ -21813,6 +22573,41 @@
                   "count": 1
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 4,
+              "forks": 1,
+              "commits": [
+                {
+                  "year": 2019,
+                  "count": 3
+                },
+                {
+                  "year": 2020,
+                  "count": 75
+                },
+                {
+                  "year": 2021,
+                  "count": 112
+                },
+                {
+                  "year": 2022,
+                  "count": 56
+                },
+                {
+                  "year": 2023,
+                  "count": 95
+                },
+                {
+                  "year": 2024,
+                  "count": 18
+                },
+                {
+                  "year": 2025,
+                  "count": 1
+                }
+              ]
             }
           ]
         }
@@ -21830,7 +22625,7 @@
       "github": "https://github.com/yowainwright/pastoralist",
       "npm": "https://www.npmjs.com/package/pastoralist",
       "current": {
-        "stars": 112,
+        "stars": 131,
         "forks": 57,
         "commits": [
           {
@@ -21855,16 +22650,16 @@
           },
           {
             "year": 2026,
-            "count": 406
+            "count": 409
           }
         ],
         "downloads": {
-          "monthly": 6823,
-          "yearly": 44959,
-          "allTime": 44959
+          "monthly": 6204,
+          "yearly": 46381,
+          "allTime": 46381
         },
         "activity": {
-          "total": 1552,
+          "total": 1555,
           "years": [
             {
               "year": 2021,
@@ -21888,7 +22683,7 @@
             },
             {
               "year": 2026,
-              "count": 406
+              "count": 409
             }
           ],
           "months": [
@@ -22102,7 +22897,7 @@
             },
             {
               "month": "2026-11",
-              "commits": 12
+              "commits": 15
             }
           ]
         },
@@ -22926,13 +23721,49 @@
               "count": 406
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 131,
+          "forks": 57,
+          "downloads": {
+            "monthly": 6204,
+            "yearly": 46381,
+            "allTime": 46381
+          },
+          "commits": [
+            {
+              "year": 2021,
+              "count": 2
+            },
+            {
+              "year": 2022,
+              "count": 381
+            },
+            {
+              "year": 2023,
+              "count": 127
+            },
+            {
+              "year": 2024,
+              "count": 155
+            },
+            {
+              "year": 2025,
+              "count": 481
+            },
+            {
+              "year": 2026,
+              "count": 409
+            }
+          ]
         }
       ],
       "repos": [
         {
           "repoPath": "yowainwright/pastoralist",
           "current": {
-            "stars": 112,
+            "stars": 131,
             "forks": 57,
             "commits": [
               {
@@ -22957,11 +23788,11 @@
               },
               {
                 "year": 2026,
-                "count": 406
+                "count": 409
               }
             ],
             "activity": {
-              "total": 1552,
+              "total": 1555,
               "years": [
                 {
                   "year": 2021,
@@ -22985,7 +23816,7 @@
                 },
                 {
                   "year": 2026,
-                  "count": 406
+                  "count": 409
                 }
               ],
               "months": [
@@ -23199,7 +24030,7 @@
                 },
                 {
                   "month": "2026-11",
-                  "commits": 12
+                  "commits": 15
                 }
               ]
             }
@@ -23755,14 +24586,45 @@
                   "count": 406
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 131,
+              "forks": 57,
+              "commits": [
+                {
+                  "year": 2021,
+                  "count": 2
+                },
+                {
+                  "year": 2022,
+                  "count": 381
+                },
+                {
+                  "year": 2023,
+                  "count": 127
+                },
+                {
+                  "year": 2024,
+                  "count": 155
+                },
+                {
+                  "year": 2025,
+                  "count": 481
+                },
+                {
+                  "year": 2026,
+                  "count": 409
+                }
+              ]
             }
           ]
         }
       ],
       "grade": {
-        "score": 59,
-        "stars": 11,
-        "monthlyDownloads": 68,
+        "score": 58,
+        "stars": 13,
+        "monthlyDownloads": 62,
         "monthlyActivity": 100,
         "commits": 100
       }
@@ -24193,6 +25055,22 @@
               "count": 7
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 2,
+          "forks": 1,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2026,
+              "count": 7
+            }
+          ]
         }
       ],
       "repos": [
@@ -24348,6 +25226,17 @@
                   "count": 7
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 2,
+              "forks": 1,
+              "commits": [
+                {
+                  "year": 2026,
+                  "count": 7
+                }
+              ]
             }
           ]
         }
@@ -24374,9 +25263,9 @@
           }
         ],
         "downloads": {
-          "monthly": 83,
-          "yearly": 1435,
-          "allTime": 1435
+          "monthly": 86,
+          "yearly": 1441,
+          "allTime": 1441
         },
         "activity": {
           "total": 26,
@@ -24884,6 +25773,22 @@
               "count": 26
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 11,
+          "forks": 0,
+          "downloads": {
+            "monthly": 86,
+            "yearly": 1441,
+            "allTime": 1441
+          },
+          "commits": [
+            {
+              "year": 2026,
+              "count": 26
+            }
+          ]
         }
       ],
       "repos": [
@@ -25136,6 +26041,17 @@
                   "count": 26
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 11,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2026,
+                  "count": 26
+                }
+              ]
             }
           ]
         }
@@ -25152,8 +26068,8 @@
       "id": "awesome-writing-tools",
       "github": "https://github.com/yowainwright/awesome-writing-tools",
       "current": {
-        "stars": 166,
-        "forks": 64,
+        "stars": 167,
+        "forks": 66,
         "commits": [
           {
             "year": 2026,
@@ -25645,14 +26561,30 @@
               "count": 14
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 167,
+          "forks": 66,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2026,
+              "count": 14
+            }
+          ]
         }
       ],
       "repos": [
         {
           "repoPath": "yowainwright/awesome-writing-tools",
           "current": {
-            "stars": 166,
-            "forks": 64,
+            "stars": 167,
+            "forks": 66,
             "commits": [
               {
                 "year": 2026,
@@ -25865,6 +26797,17 @@
               "date": "2026-11-23",
               "stars": 166,
               "forks": 64,
+              "commits": [
+                {
+                  "year": 2026,
+                  "count": 14
+                }
+              ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 167,
+              "forks": 66,
               "commits": [
                 {
                   "year": 2026,
@@ -26289,6 +27232,17 @@
             "allTime": 0
           },
           "commits": []
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 11,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": []
         }
       ],
       "repos": [
@@ -26424,6 +27378,12 @@
               "stars": 11,
               "forks": 0,
               "commits": []
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 11,
+              "forks": 0,
+              "commits": []
             }
           ]
         }
@@ -26490,9 +27450,9 @@
           }
         ],
         "downloads": {
-          "monthly": 120061,
-          "yearly": 1095870,
-          "allTime": 1095870
+          "monthly": 124692,
+          "yearly": 1124436,
+          "allTime": 1124436
         },
         "activity": {
           "total": 1178,
@@ -28072,6 +29032,62 @@
               "count": 30
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 2247,
+          "forks": 130,
+          "downloads": {
+            "monthly": 124692,
+            "yearly": 1124436,
+            "allTime": 1124436
+          },
+          "commits": [
+            {
+              "year": 2016,
+              "count": 84
+            },
+            {
+              "year": 2017,
+              "count": 34
+            },
+            {
+              "year": 2018,
+              "count": 43
+            },
+            {
+              "year": 2019,
+              "count": 23
+            },
+            {
+              "year": 2020,
+              "count": 115
+            },
+            {
+              "year": 2021,
+              "count": 219
+            },
+            {
+              "year": 2022,
+              "count": 155
+            },
+            {
+              "year": 2023,
+              "count": 135
+            },
+            {
+              "year": 2024,
+              "count": 200
+            },
+            {
+              "year": 2025,
+              "count": 140
+            },
+            {
+              "year": 2026,
+              "count": 30
+            }
+          ]
         }
       ],
       "repos": [
@@ -28204,6 +29220,12 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 2077,
+              "forks": 120,
+              "commits": []
+            },
+            {
+              "date": "2026-11-30",
               "stars": 2077,
               "forks": 120,
               "commits": []
@@ -29571,6 +30593,57 @@
                   "count": 30
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 170,
+              "forks": 10,
+              "commits": [
+                {
+                  "year": 2016,
+                  "count": 84
+                },
+                {
+                  "year": 2017,
+                  "count": 34
+                },
+                {
+                  "year": 2018,
+                  "count": 43
+                },
+                {
+                  "year": 2019,
+                  "count": 23
+                },
+                {
+                  "year": 2020,
+                  "count": 115
+                },
+                {
+                  "year": 2021,
+                  "count": 219
+                },
+                {
+                  "year": 2022,
+                  "count": 155
+                },
+                {
+                  "year": 2023,
+                  "count": 135
+                },
+                {
+                  "year": 2024,
+                  "count": 200
+                },
+                {
+                  "year": 2025,
+                  "count": 140
+                },
+                {
+                  "year": 2026,
+                  "count": 30
+                }
+              ]
             }
           ]
         }
@@ -30034,6 +31107,22 @@
               "count": 3
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 0,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2026,
+              "count": 3
+            }
+          ]
         }
       ],
       "repos": [
@@ -30206,6 +31295,17 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 0,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2026,
+                  "count": 3
+                }
+              ]
+            },
+            {
+              "date": "2026-11-30",
               "stars": 0,
               "forks": 0,
               "commits": [
@@ -30958,6 +32058,30 @@
               "count": 9
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2023,
+              "count": 10
+            },
+            {
+              "year": 2024,
+              "count": 34
+            },
+            {
+              "year": 2025,
+              "count": 9
+            }
+          ]
         }
       ],
       "repos": [
@@ -31419,6 +32543,25 @@
                   "count": 9
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 1,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2023,
+                  "count": 10
+                },
+                {
+                  "year": 2024,
+                  "count": 34
+                },
+                {
+                  "year": 2025,
+                  "count": 9
+                }
+              ]
             }
           ]
         }
@@ -31837,6 +32980,17 @@
             "allTime": 0
           },
           "commits": []
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 28,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": []
         }
       ],
       "repos": [
@@ -31969,6 +33123,12 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 28,
+              "forks": 0,
+              "commits": []
+            },
+            {
+              "date": "2026-11-30",
               "stars": 28,
               "forks": 0,
               "commits": []
@@ -32390,6 +33550,17 @@
             "allTime": 0
           },
           "commits": []
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 31,
+          "forks": 5,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": []
         }
       ],
       "repos": [
@@ -32522,6 +33693,12 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 31,
+              "forks": 5,
+              "commits": []
+            },
+            {
+              "date": "2026-11-30",
               "stars": 31,
               "forks": 5,
               "commits": []
@@ -33064,6 +34241,22 @@
               "count": 7
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 0,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2025,
+              "count": 7
+            }
+          ]
         }
       ],
       "repos": [
@@ -33320,6 +34513,17 @@
                   "count": 7
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 0,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2025,
+                  "count": 7
+                }
+              ]
             }
           ]
         }
@@ -33337,7 +34541,7 @@
       "github": "https://github.com/yowainwright/es-check",
       "npm": "https://www.npmjs.com/package/es-check",
       "current": {
-        "stars": 220,
+        "stars": 233,
         "forks": 27,
         "commits": [
           {
@@ -33346,16 +34550,16 @@
           },
           {
             "year": 2026,
-            "count": 77
+            "count": 82
           }
         ],
         "downloads": {
-          "monthly": 1428699,
-          "yearly": 9506414,
-          "allTime": 9506414
+          "monthly": 1438851,
+          "yearly": 9915694,
+          "allTime": 9915694
         },
         "activity": {
-          "total": 109,
+          "total": 114,
           "years": [
             {
               "year": 2025,
@@ -33363,7 +34567,7 @@
             },
             {
               "year": 2026,
-              "count": 77
+              "count": 82
             }
           ],
           "months": [
@@ -33425,7 +34629,7 @@
             },
             {
               "month": "2026-11",
-              "commits": 11
+              "commits": 16
             }
           ]
         },
@@ -33980,13 +35184,33 @@
               "count": 77
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 233,
+          "forks": 27,
+          "downloads": {
+            "monthly": 1438851,
+            "yearly": 9915694,
+            "allTime": 9915694
+          },
+          "commits": [
+            {
+              "year": 2025,
+              "count": 32
+            },
+            {
+              "year": 2026,
+              "count": 82
+            }
+          ]
         }
       ],
       "repos": [
         {
           "repoPath": "yowainwright/es-check",
           "current": {
-            "stars": 220,
+            "stars": 233,
             "forks": 27,
             "commits": [
               {
@@ -33995,11 +35219,11 @@
               },
               {
                 "year": 2026,
-                "count": 77
+                "count": 82
               }
             ],
             "activity": {
-              "total": 109,
+              "total": 114,
               "years": [
                 {
                   "year": 2025,
@@ -34007,7 +35231,7 @@
                 },
                 {
                   "year": 2026,
-                  "count": 77
+                  "count": 82
                 }
               ],
               "months": [
@@ -34069,7 +35293,7 @@
                 },
                 {
                   "month": "2026-11",
-                  "commits": 11
+                  "commits": 16
                 }
               ]
             }
@@ -34356,16 +35580,31 @@
                   "count": 77
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 233,
+              "forks": 27,
+              "commits": [
+                {
+                  "year": 2025,
+                  "count": 32
+                },
+                {
+                  "year": 2026,
+                  "count": 82
+                }
+              ]
             }
           ]
         }
       ],
       "grade": {
-        "score": 45,
-        "stars": 22,
+        "score": 46,
+        "stars": 23,
         "monthlyDownloads": 100,
-        "monthlyActivity": 22,
-        "commits": 22
+        "monthlyActivity": 23,
+        "commits": 23
       }
     },
     "fast-brake": {
@@ -34899,6 +36138,22 @@
               "count": 98
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1,
+          "forks": 1,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2025,
+              "count": 98
+            }
+          ]
         }
       ],
       "repos": [
@@ -35151,6 +36406,17 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 1,
+              "forks": 1,
+              "commits": [
+                {
+                  "year": 2025,
+                  "count": 98
+                }
+              ]
+            },
+            {
+              "date": "2026-11-30",
               "stars": 1,
               "forks": 1,
               "commits": [
@@ -36154,6 +37420,38 @@
               "count": 26
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 6,
+          "forks": 1,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2022,
+              "count": 167
+            },
+            {
+              "year": 2023,
+              "count": 67
+            },
+            {
+              "year": 2024,
+              "count": 100
+            },
+            {
+              "year": 2025,
+              "count": 87
+            },
+            {
+              "year": 2026,
+              "count": 26
+            }
+          ]
         }
       ],
       "repos": [
@@ -36866,6 +38164,33 @@
                   "count": 26
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 6,
+              "forks": 1,
+              "commits": [
+                {
+                  "year": 2022,
+                  "count": 167
+                },
+                {
+                  "year": 2023,
+                  "count": 67
+                },
+                {
+                  "year": 2024,
+                  "count": 100
+                },
+                {
+                  "year": 2025,
+                  "count": 87
+                },
+                {
+                  "year": 2026,
+                  "count": 26
+                }
+              ]
             }
           ]
         }
@@ -37293,6 +38618,17 @@
             "allTime": 0
           },
           "commits": []
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 0,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": []
         }
       ],
       "repos": [
@@ -37437,6 +38773,12 @@
               "stars": 0,
               "forks": 0,
               "commits": []
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 0,
+              "forks": 0,
+              "commits": []
             }
           ]
         }
@@ -37466,7 +38808,7 @@
           },
           {
             "year": 2026,
-            "count": 189
+            "count": 192
           }
         ],
         "downloads": {
@@ -37475,7 +38817,7 @@
           "allTime": 0
         },
         "activity": {
-          "total": 271,
+          "total": 274,
           "years": [
             {
               "year": 2024,
@@ -37487,7 +38829,7 @@
             },
             {
               "year": 2026,
-              "count": 189
+              "count": 192
             }
           ],
           "months": [
@@ -37569,11 +38911,11 @@
             },
             {
               "month": "2026-11",
-              "commits": 4
+              "commits": 7
             }
           ]
         },
-        "openIssues": 7,
+        "openIssues": 3,
         "contributors": 10,
         "bundleSize": 0
       },
@@ -38168,6 +39510,30 @@
               "count": 189
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 82,
+          "forks": 17,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2024,
+              "count": 2
+            },
+            {
+              "year": 2025,
+              "count": 80
+            },
+            {
+              "year": 2026,
+              "count": 192
+            }
+          ]
         }
       ],
       "repos": [
@@ -38187,11 +39553,11 @@
               },
               {
                 "year": 2026,
-                "count": 189
+                "count": 192
               }
             ],
             "activity": {
-              "total": 271,
+              "total": 274,
               "years": [
                 {
                   "year": 2024,
@@ -38203,7 +39569,7 @@
                 },
                 {
                   "year": 2026,
-                  "count": 189
+                  "count": 192
                 }
               ],
               "months": [
@@ -38285,7 +39651,7 @@
                 },
                 {
                   "month": "2026-11",
-                  "commits": 4
+                  "commits": 7
                 }
               ]
             }
@@ -38616,6 +39982,25 @@
                   "count": 189
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 82,
+              "forks": 17,
+              "commits": [
+                {
+                  "year": 2024,
+                  "count": 2
+                },
+                {
+                  "year": 2025,
+                  "count": 80
+                },
+                {
+                  "year": 2026,
+                  "count": 192
+                }
+              ]
             }
           ]
         }
@@ -38624,8 +40009,8 @@
         "score": 22,
         "stars": 8,
         "monthlyDownloads": 0,
-        "monthlyActivity": 54,
-        "commits": 54
+        "monthlyActivity": 55,
+        "commits": 55
       }
     },
     "merge-tsconfigs": {
@@ -39467,6 +40852,34 @@
               "count": 28
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 3,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2023,
+              "count": 104
+            },
+            {
+              "year": 2024,
+              "count": 26
+            },
+            {
+              "year": 2025,
+              "count": 8
+            },
+            {
+              "year": 2026,
+              "count": 28
+            }
+          ]
         }
       ],
       "repos": [
@@ -40035,6 +41448,29 @@
                   "count": 28
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 3,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2023,
+                  "count": 104
+                },
+                {
+                  "year": 2024,
+                  "count": 26
+                },
+                {
+                  "year": 2025,
+                  "count": 8
+                },
+                {
+                  "year": 2026,
+                  "count": 28
+                }
+              ]
             }
           ]
         }
@@ -40053,12 +41489,12 @@
       "npm": "https://www.npmjs.com/package/postmate",
       "current": {
         "stars": 1920,
-        "forks": 181,
+        "forks": 180,
         "commits": [],
         "downloads": {
-          "monthly": 155606,
-          "yearly": 1361128,
-          "allTime": 1361128
+          "monthly": 154962,
+          "yearly": 1398918,
+          "allTime": 1398918
         },
         "activity": {
           "total": 0,
@@ -40067,7 +41503,7 @@
         },
         "openIssues": 56,
         "contributors": 21,
-        "bundleSize": 1485
+        "bundleSize": 1496
       },
       "history": [
         {
@@ -40454,6 +41890,17 @@
             "allTime": 1361128
           },
           "commits": []
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1920,
+          "forks": 180,
+          "downloads": {
+            "monthly": 154962,
+            "yearly": 1398918,
+            "allTime": 1398918
+          },
+          "commits": []
         }
       ],
       "repos": [
@@ -40461,7 +41908,7 @@
           "repoPath": "dollarshaveclub/postmate",
           "current": {
             "stars": 1920,
-            "forks": 181,
+            "forks": 180,
             "commits": [],
             "activity": {
               "total": 0,
@@ -40589,6 +42036,12 @@
               "stars": 1920,
               "forks": 181,
               "commits": []
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 1920,
+              "forks": 180,
+              "commits": []
             }
           ]
         }
@@ -40610,9 +42063,9 @@
         "forks": 52,
         "commits": [],
         "downloads": {
-          "monthly": 23830,
-          "yearly": 461132,
-          "allTime": 461132
+          "monthly": 27209,
+          "yearly": 469955,
+          "allTime": 469955
         },
         "activity": {
           "total": 0,
@@ -40621,7 +42074,7 @@
         },
         "openIssues": 2,
         "contributors": 27,
-        "bundleSize": 555
+        "bundleSize": 540
       },
       "history": [
         {
@@ -41017,6 +42470,17 @@
             "allTime": 461132
           },
           "commits": []
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1638,
+          "forks": 52,
+          "downloads": {
+            "monthly": 27209,
+            "yearly": 469955,
+            "allTime": 469955
+          },
+          "commits": []
         }
       ],
       "repos": [
@@ -41149,6 +42613,12 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 1574,
+              "forks": 49,
+              "commits": []
+            },
+            {
+              "date": "2026-11-30",
               "stars": 1574,
               "forks": 49,
               "commits": []
@@ -41296,6 +42766,12 @@
               "stars": 64,
               "forks": 3,
               "commits": []
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 64,
+              "forks": 3,
+              "commits": []
             }
           ]
         }
@@ -41313,8 +42789,8 @@
       "github": "https://github.com/koajs/koa",
       "npm": "https://www.npmjs.com/package/koa",
       "current": {
-        "stars": 35683,
-        "forks": 3366,
+        "stars": 35682,
+        "forks": 3417,
         "commits": [
           {
             "year": 2015,
@@ -41362,16 +42838,16 @@
           },
           {
             "year": 2026,
-            "count": 46
+            "count": 51
           }
         ],
         "downloads": {
-          "monthly": 39973333,
-          "yearly": 369587602,
-          "allTime": 369587602
+          "monthly": 39326738,
+          "yearly": 378967641,
+          "allTime": 378967641
         },
         "activity": {
-          "total": 548,
+          "total": 553,
           "years": [
             {
               "year": 2015,
@@ -41419,7 +42895,7 @@
             },
             {
               "year": 2026,
-              "count": 46
+              "count": 51
             }
           ],
           "months": [
@@ -41781,11 +43257,11 @@
             },
             {
               "month": "2026-11",
-              "commits": 13
+              "commits": 18
             }
           ]
         },
-        "openIssues": 57,
+        "openIssues": 56,
         "contributors": 243,
         "bundleSize": 40435
       },
@@ -43032,14 +44508,74 @@
               "count": 46
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 35682,
+          "forks": 3417,
+          "downloads": {
+            "monthly": 39326738,
+            "yearly": 378967641,
+            "allTime": 378967641
+          },
+          "commits": [
+            {
+              "year": 2015,
+              "count": 2
+            },
+            {
+              "year": 2016,
+              "count": 53
+            },
+            {
+              "year": 2017,
+              "count": 106
+            },
+            {
+              "year": 2018,
+              "count": 55
+            },
+            {
+              "year": 2019,
+              "count": 39
+            },
+            {
+              "year": 2020,
+              "count": 34
+            },
+            {
+              "year": 2021,
+              "count": 57
+            },
+            {
+              "year": 2022,
+              "count": 30
+            },
+            {
+              "year": 2023,
+              "count": 13
+            },
+            {
+              "year": 2024,
+              "count": 31
+            },
+            {
+              "year": 2025,
+              "count": 82
+            },
+            {
+              "year": 2026,
+              "count": 51
+            }
+          ]
         }
       ],
       "repos": [
         {
           "repoPath": "koajs/koa",
           "current": {
-            "stars": 35683,
-            "forks": 3366,
+            "stars": 35682,
+            "forks": 3417,
             "commits": [
               {
                 "year": 2015,
@@ -43087,11 +44623,11 @@
               },
               {
                 "year": 2026,
-                "count": 46
+                "count": 51
               }
             ],
             "activity": {
-              "total": 548,
+              "total": 553,
               "years": [
                 {
                   "year": 2015,
@@ -43139,7 +44675,7 @@
                 },
                 {
                   "year": 2026,
-                  "count": 46
+                  "count": 51
                 }
               ],
               "months": [
@@ -43501,7 +45037,7 @@
                 },
                 {
                   "month": "2026-11",
-                  "commits": 13
+                  "commits": 18
                 }
               ]
             }
@@ -44484,6 +46020,61 @@
                   "count": 46
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 35682,
+              "forks": 3417,
+              "commits": [
+                {
+                  "year": 2015,
+                  "count": 2
+                },
+                {
+                  "year": 2016,
+                  "count": 53
+                },
+                {
+                  "year": 2017,
+                  "count": 106
+                },
+                {
+                  "year": 2018,
+                  "count": 55
+                },
+                {
+                  "year": 2019,
+                  "count": 39
+                },
+                {
+                  "year": 2020,
+                  "count": 34
+                },
+                {
+                  "year": 2021,
+                  "count": 57
+                },
+                {
+                  "year": 2022,
+                  "count": 30
+                },
+                {
+                  "year": 2023,
+                  "count": 13
+                },
+                {
+                  "year": 2024,
+                  "count": 31
+                },
+                {
+                  "year": 2025,
+                  "count": 82
+                },
+                {
+                  "year": 2026,
+                  "count": 51
+                }
+              ]
             }
           ]
         }
@@ -45016,6 +46607,22 @@
               "count": 5
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 0,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2026,
+              "count": 5
+            }
+          ]
         }
       ],
       "repos": [
@@ -45257,6 +46864,17 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 0,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2026,
+                  "count": 5
+                }
+              ]
+            },
+            {
+              "date": "2026-11-30",
               "stars": 0,
               "forks": 0,
               "commits": [
@@ -45905,6 +47523,30 @@
               "count": 1
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 3,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2024,
+              "count": 1
+            },
+            {
+              "year": 2025,
+              "count": 61
+            },
+            {
+              "year": 2026,
+              "count": 1
+            }
+          ]
         }
       ],
       "repos": [
@@ -46246,6 +47888,25 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 3,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2024,
+                  "count": 1
+                },
+                {
+                  "year": 2025,
+                  "count": 61
+                },
+                {
+                  "year": 2026,
+                  "count": 1
+                }
+              ]
+            },
+            {
+              "date": "2026-11-30",
               "stars": 3,
               "forks": 0,
               "commits": [
@@ -46807,6 +48468,22 @@
               "count": 35
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 3,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2026,
+              "count": 35
+            }
+          ]
         }
       ],
       "repos": [
@@ -47061,6 +48738,17 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 3,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2026,
+                  "count": 35
+                }
+              ]
+            },
+            {
+              "date": "2026-11-30",
               "stars": 3,
               "forks": 0,
               "commits": [
@@ -47592,6 +49280,22 @@
               "count": 11
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2025,
+              "count": 11
+            }
+          ]
         }
       ],
       "repos": [
@@ -47824,6 +49528,17 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 1,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2025,
+                  "count": 11
+                }
+              ]
+            },
+            {
+              "date": "2026-11-30",
               "stars": 1,
               "forks": 0,
               "commits": [
@@ -48259,6 +49974,17 @@
             "allTime": 0
           },
           "commits": []
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 2,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": []
         }
       ],
       "repos": [
@@ -48403,6 +50129,12 @@
               "stars": 2,
               "forks": 0,
               "commits": []
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 2,
+              "forks": 0,
+              "commits": []
             }
           ]
         }
@@ -48424,9 +50156,9 @@
         "forks": 173,
         "commits": [],
         "downloads": {
-          "monthly": 139436,
-          "yearly": 1679187,
-          "allTime": 1679187
+          "monthly": 126961,
+          "yearly": 1691078,
+          "allTime": 1691078
         },
         "activity": {
           "total": 0,
@@ -48435,7 +50167,7 @@
         },
         "openIssues": 29,
         "contributors": 62,
-        "bundleSize": 2183
+        "bundleSize": 2204
       },
       "history": [
         {
@@ -48822,6 +50554,17 @@
             "allTime": 1679187
           },
           "commits": []
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 2406,
+          "forks": 173,
+          "downloads": {
+            "monthly": 126961,
+            "yearly": 1691078,
+            "allTime": 1691078
+          },
+          "commits": []
         }
       ],
       "repos": [
@@ -48954,6 +50697,12 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 2155,
+              "forks": 159,
+              "commits": []
+            },
+            {
+              "date": "2026-11-30",
               "stars": 2155,
               "forks": 159,
               "commits": []
@@ -49092,6 +50841,12 @@
               "stars": 251,
               "forks": 14,
               "commits": []
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 251,
+              "forks": 14,
+              "commits": []
             }
           ]
         }
@@ -49108,8 +50863,8 @@
       "id": "pk",
       "github": "https://github.com/yowainwright/pk",
       "current": {
-        "stars": 1,
-        "forks": 0,
+        "stars": 32,
+        "forks": 3,
         "commits": [
           {
             "year": 2025,
@@ -49117,7 +50872,7 @@
           },
           {
             "year": 2026,
-            "count": 120
+            "count": 122
           }
         ],
         "downloads": {
@@ -49126,7 +50881,7 @@
           "allTime": 0
         },
         "activity": {
-          "total": 123,
+          "total": 125,
           "years": [
             {
               "year": 2025,
@@ -49134,7 +50889,7 @@
             },
             {
               "year": 2026,
-              "count": 120
+              "count": 122
             }
           ],
           "months": [
@@ -49168,11 +50923,11 @@
             },
             {
               "month": "2026-11",
-              "commits": 6
+              "commits": 8
             }
           ]
         },
-        "openIssues": 0,
+        "openIssues": 1,
         "contributors": 3,
         "bundleSize": 0
       },
@@ -49675,14 +51430,34 @@
               "count": 120
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 32,
+          "forks": 3,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2025,
+              "count": 3
+            },
+            {
+              "year": 2026,
+              "count": 122
+            }
+          ]
         }
       ],
       "repos": [
         {
           "repoPath": "yowainwright/pk",
           "current": {
-            "stars": 1,
-            "forks": 0,
+            "stars": 32,
+            "forks": 3,
             "commits": [
               {
                 "year": 2025,
@@ -49690,11 +51465,11 @@
               },
               {
                 "year": 2026,
-                "count": 120
+                "count": 122
               }
             ],
             "activity": {
-              "total": 123,
+              "total": 125,
               "years": [
                 {
                   "year": 2025,
@@ -49702,7 +51477,7 @@
                 },
                 {
                   "year": 2026,
-                  "count": 120
+                  "count": 122
                 }
               ],
               "months": [
@@ -49736,7 +51511,7 @@
                 },
                 {
                   "month": "2026-11",
-                  "commits": 6
+                  "commits": 8
                 }
               ]
             }
@@ -49975,13 +51750,28 @@
                   "count": 120
                 }
               ]
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 32,
+              "forks": 3,
+              "commits": [
+                {
+                  "year": 2025,
+                  "count": 3
+                },
+                {
+                  "year": 2026,
+                  "count": 122
+                }
+              ]
             }
           ]
         }
       ],
       "grade": {
-        "score": 9,
-        "stars": 0,
+        "score": 10,
+        "stars": 3,
         "monthlyDownloads": 0,
         "monthlyActivity": 25,
         "commits": 25
@@ -49996,9 +51786,9 @@
         "forks": 36,
         "commits": [],
         "downloads": {
-          "monthly": 3657,
-          "yearly": 35076,
-          "allTime": 35076
+          "monthly": 3680,
+          "yearly": 35758,
+          "allTime": 35758
         },
         "activity": {
           "total": 0,
@@ -50007,7 +51797,7 @@
         },
         "openIssues": 6,
         "contributors": 17,
-        "bundleSize": 588
+        "bundleSize": 600
       },
       "history": [
         {
@@ -50394,6 +52184,17 @@
             "allTime": 35076
           },
           "commits": []
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 685,
+          "forks": 36,
+          "downloads": {
+            "monthly": 3680,
+            "yearly": 35758,
+            "allTime": 35758
+          },
+          "commits": []
         }
       ],
       "repos": [
@@ -50529,6 +52330,12 @@
               "stars": 646,
               "forks": 33,
               "commits": []
+            },
+            {
+              "date": "2026-11-30",
+              "stars": 646,
+              "forks": 33,
+              "commits": []
             }
           ]
         },
@@ -50661,6 +52468,12 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 39,
+              "forks": 3,
+              "commits": []
+            },
+            {
+              "date": "2026-11-30",
               "stars": 39,
               "forks": 3,
               "commits": []
@@ -51190,6 +53003,22 @@
               "count": 84
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 0,
+          "forks": 0,
+          "downloads": {
+            "monthly": 0,
+            "yearly": 0,
+            "allTime": 0
+          },
+          "commits": [
+            {
+              "year": 2026,
+              "count": 84
+            }
+          ]
         }
       ],
       "repos": [
@@ -51425,6 +53254,17 @@
             },
             {
               "date": "2026-11-23",
+              "stars": 0,
+              "forks": 0,
+              "commits": [
+                {
+                  "year": 2026,
+                  "count": 84
+                }
+              ]
+            },
+            {
+              "date": "2026-11-30",
               "stars": 0,
               "forks": 0,
               "commits": [

@@ -127,8 +127,8 @@
   },
   "codependence": {
     "grade": {
-      "score": 66,
-      "stars": 4,
+      "score": 67,
+      "stars": 5,
       "monthlyDownloads": 100,
       "monthlyActivity": 100,
       "commits": 100
@@ -145,9 +145,9 @@
   },
   "pastoralist": {
     "grade": {
-      "score": 59,
-      "stars": 11,
-      "monthlyDownloads": 68,
+      "score": 58,
+      "stars": 13,
+      "monthlyDownloads": 62,
       "monthlyActivity": 100,
       "commits": 100
     }
@@ -244,11 +244,11 @@
   },
   "es-check": {
     "grade": {
-      "score": 45,
-      "stars": 22,
+      "score": 46,
+      "stars": 23,
       "monthlyDownloads": 100,
-      "monthlyActivity": 22,
-      "commits": 22
+      "monthlyActivity": 23,
+      "commits": 23
     }
   },
   "fast-brake": {
@@ -283,8 +283,8 @@
       "score": 22,
       "stars": 8,
       "monthlyDownloads": 0,
-      "monthlyActivity": 54,
-      "commits": 54
+      "monthlyActivity": 55,
+      "commits": 55
     }
   },
   "merge-tsconfigs": {
@@ -379,8 +379,8 @@
   },
   "pk": {
     "grade": {
-      "score": 9,
-      "stars": 0,
+      "score": 10,
+      "stars": 3,
       "monthlyDownloads": 0,
       "monthlyActivity": 25,
       "commits": 25
