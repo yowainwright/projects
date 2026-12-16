@@ -46,9 +46,9 @@
   },
   "mini-cookies": {
     "grade": {
-      "score": 3,
+      "score": 4,
       "stars": 1,
-      "monthlyDownloads": 2,
+      "monthlyDownloads": 6,
       "monthlyActivity": 6,
       "commits": 6
     }
@@ -67,8 +67,8 @@
       "score": 10,
       "stars": 3,
       "monthlyDownloads": 0,
-      "monthlyActivity": 25,
-      "commits": 25
+      "monthlyActivity": 26,
+      "commits": 26
     }
   },
   "logsdx": {
@@ -82,11 +82,11 @@
   },
   "diu": {
     "grade": {
-      "score": 16,
-      "stars": 3,
+      "score": 17,
+      "stars": 5,
       "monthlyDownloads": 0,
-      "monthlyActivity": 43,
-      "commits": 43
+      "monthlyActivity": 44,
+      "commits": 44
     }
   },
   "shave": {
@@ -118,11 +118,11 @@
   },
   "es-check": {
     "grade": {
-      "score": 47,
-      "stars": 26,
+      "score": 49,
+      "stars": 28,
       "monthlyDownloads": 100,
-      "monthlyActivity": 23,
-      "commits": 23
+      "monthlyActivity": 25,
+      "commits": 25
     }
   },
   "rssm": {
@@ -136,8 +136,8 @@
   },
   "codependence": {
     "grade": {
-      "score": 67,
-      "stars": 7,
+      "score": 69,
+      "stars": 10,
       "monthlyDownloads": 100,
       "monthlyActivity": 100,
       "commits": 100
@@ -154,18 +154,18 @@
   },
   "pastoralist": {
     "grade": {
-      "score": 61,
-      "stars": 19,
-      "monthlyDownloads": 63,
+      "score": 63,
+      "stars": 20,
+      "monthlyDownloads": 69,
       "monthlyActivity": 100,
       "commits": 100
     }
   },
   "scrolldir": {
     "grade": {
-      "score": 35,
+      "score": 36,
       "stars": 69,
-      "monthlyDownloads": 37,
+      "monthlyDownloads": 38,
       "monthlyActivity": 0,
       "commits": 0
     }
@@ -354,7 +354,7 @@
     "grade": {
       "score": 27,
       "stars": 1,
-      "monthlyDownloads": 4,
+      "monthlyDownloads": 5,
       "monthlyActivity": 72,
       "commits": 72
     }
