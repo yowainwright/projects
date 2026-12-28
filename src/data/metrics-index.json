@@ -1,92 +1,20 @@
 {
-  "postmate": {
-    "grade": {
-      "score": 65,
-      "stars": 100,
-      "monthlyDownloads": 100,
-      "monthlyActivity": 0,
-      "commits": 0
-    }
-  },
-  "algorithms": {
-    "grade": {
-      "score": 0,
-      "stars": 0,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 1,
-      "commits": 1
-    }
-  },
-  "lifecycle": {
-    "grade": {
-      "score": 22,
-      "stars": 8,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 55,
-      "commits": 55
-    }
-  },
-  "generate-clean-number": {
-    "grade": {
-      "score": 0,
-      "stars": 1,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 0,
-      "commits": 0
-    }
-  },
-  "prisma-migrations": {
-    "grade": {
-      "score": 2,
-      "stars": 1,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 6,
-      "commits": 6
-    }
-  },
-  "mini-cookies": {
+  "intrinsic-dependencies": {
     "grade": {
       "score": 3,
-      "stars": 1,
-      "monthlyDownloads": 2,
-      "monthlyActivity": 6,
-      "commits": 6
-    }
-  },
-  "monorepo-utilities": {
-    "grade": {
-      "score": 0,
-      "stars": 1,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 0,
-      "commits": 0
-    }
-  },
-  "pk": {
-    "grade": {
-      "score": 10,
-      "stars": 3,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 25,
-      "commits": 25
-    }
-  },
-  "logsdx": {
-    "grade": {
-      "score": 5,
       "stars": 0,
       "monthlyDownloads": 0,
-      "monthlyActivity": 13,
-      "commits": 13
+      "monthlyActivity": 8,
+      "commits": 8
     }
   },
-  "diu": {
+  "jspm": {
     "grade": {
-      "score": 16,
-      "stars": 3,
+      "score": 32,
+      "stars": 8,
       "monthlyDownloads": 0,
-      "monthlyActivity": 43,
-      "commits": 43
+      "monthlyActivity": 83,
+      "commits": 83
     }
   },
   "shave": {
@@ -98,16 +26,43 @@
       "commits": 100
     }
   },
-  "fjsf": {
+  "awesome-policy-tools": {
     "grade": {
-      "score": 1,
+      "score": 0,
       "stars": 0,
       "monthlyDownloads": 0,
-      "monthlyActivity": 2,
-      "commits": 2
+      "monthlyActivity": 0,
+      "commits": 0
     }
   },
-  "xldx": {
+  "es-check": {
+    "grade": {
+      "score": 50,
+      "stars": 29,
+      "monthlyDownloads": 100,
+      "monthlyActivity": 28,
+      "commits": 28
+    }
+  },
+  "fast-brake": {
+    "grade": {
+      "score": 7,
+      "stars": 0,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 20,
+      "commits": 20
+    }
+  },
+  "datastructures": {
+    "grade": {
+      "score": 35,
+      "stars": 1,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 100,
+      "commits": 100
+    }
+  },
+  "algorithms": {
     "grade": {
       "score": 0,
       "stars": 0,
@@ -116,13 +71,103 @@
       "commits": 1
     }
   },
-  "es-check": {
+  "stdouttojson": {
     "grade": {
-      "score": 47,
-      "stars": 26,
+      "score": 27,
+      "stars": 1,
+      "monthlyDownloads": 6,
+      "monthlyActivity": 72,
+      "commits": 72
+    }
+  },
+  "stickybits": {
+    "grade": {
+      "score": 65,
+      "stars": 100,
       "monthlyDownloads": 100,
-      "monthlyActivity": 23,
-      "commits": 23
+      "monthlyActivity": 0,
+      "commits": 0
+    }
+  },
+  "postmate": {
+    "grade": {
+      "score": 65,
+      "stars": 100,
+      "monthlyDownloads": 100,
+      "monthlyActivity": 0,
+      "commits": 0
+    }
+  },
+  "fasthar": {
+    "grade": {
+      "score": 0,
+      "stars": 0,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 1,
+      "commits": 1
+    }
+  },
+  "codependence": {
+    "grade": {
+      "score": 70,
+      "stars": 14,
+      "monthlyDownloads": 100,
+      "monthlyActivity": 100,
+      "commits": 100
+    }
+  },
+  "lifecycle": {
+    "grade": {
+      "score": 22,
+      "stars": 8,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 55,
+      "commits": 55
+    }
+  },
+  "prisma-migrations": {
+    "grade": {
+      "score": 2,
+      "stars": 1,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 6,
+      "commits": 6
+    }
+  },
+  "merge-tsconfigs": {
+    "grade": {
+      "score": 12,
+      "stars": 0,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 33,
+      "commits": 33
+    }
+  },
+  "developer-ci-benefits": {
+    "grade": {
+      "score": 1,
+      "stars": 3,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 0,
+      "commits": 0
+    }
+  },
+  "1ls": {
+    "grade": {
+      "score": 6,
+      "stars": 0,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 17,
+      "commits": 17
+    }
+  },
+  "envdx": {
+    "grade": {
+      "score": 0,
+      "stars": 0,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 1,
+      "commits": 1
     }
   },
   "rssm": {
@@ -134,52 +179,178 @@
       "commits": 2
     }
   },
-  "codependence": {
+  "macrustle": {
     "grade": {
-      "score": 67,
+      "score": 25,
+      "stars": 0,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 72,
+      "commits": 72
+    }
+  },
+  "awesome-writing-tools": {
+    "grade": {
+      "score": 7,
+      "stars": 17,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 3,
+      "commits": 3
+    }
+  },
+  "mini-cookies": {
+    "grade": {
+      "score": 5,
+      "stars": 1,
+      "monthlyDownloads": 10,
+      "monthlyActivity": 6,
+      "commits": 6
+    }
+  },
+  "pastoralist": {
+    "grade": {
+      "score": 65,
+      "stars": 22,
+      "monthlyDownloads": 73,
+      "monthlyActivity": 100,
+      "commits": 100
+    }
+  },
+  "xldx": {
+    "grade": {
+      "score": 0,
+      "stars": 0,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 1,
+      "commits": 1
+    }
+  },
+  "sassimple": {
+    "grade": {
+      "score": 8,
+      "stars": 1,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 21,
+      "commits": 21
+    }
+  },
+  "typescript-lib-starter": {
+    "grade": {
+      "score": 0,
+      "stars": 0,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 0,
+      "commits": 0
+    }
+  },
+  "diu": {
+    "grade": {
+      "score": 18,
       "stars": 7,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 44,
+      "commits": 44
+    }
+  },
+  "common-utilities": {
+    "grade": {
+      "score": 36,
+      "stars": 3,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 100,
+      "commits": 100
+    }
+  },
+  "mousecase": {
+    "grade": {
+      "score": 1,
+      "stars": 3,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 0,
+      "commits": 0
+    }
+  },
+  "koa": {
+    "grade": {
+      "score": 100,
+      "stars": 100,
       "monthlyDownloads": 100,
       "monthlyActivity": 100,
       "commits": 100
     }
   },
-  "intrinsic-dependencies": {
+  "monorepo-utilities": {
     "grade": {
-      "score": 2,
-      "stars": 0,
+      "score": 0,
+      "stars": 1,
       "monthlyDownloads": 0,
-      "monthlyActivity": 7,
-      "commits": 7
-    }
-  },
-  "pastoralist": {
-    "grade": {
-      "score": 61,
-      "stars": 19,
-      "monthlyDownloads": 63,
-      "monthlyActivity": 100,
-      "commits": 100
-    }
-  },
-  "scrolldir": {
-    "grade": {
-      "score": 35,
-      "stars": 69,
-      "monthlyDownloads": 37,
       "monthlyActivity": 0,
       "commits": 0
     }
   },
-  "jspm": {
+  "md-page-to-json": {
     "grade": {
-      "score": 32,
-      "stars": 8,
+      "score": 4,
+      "stars": 0,
       "monthlyDownloads": 0,
-      "monthlyActivity": 82,
-      "commits": 82
+      "monthlyActivity": 11,
+      "commits": 11
     }
   },
-  "typescript-lib-starter": {
+  "awesome-monorepo-utilities": {
+    "grade": {
+      "score": 0,
+      "stars": 1,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 0,
+      "commits": 0
+    }
+  },
+  "codesandbox-cli-template": {
+    "grade": {
+      "score": 0,
+      "stars": 0,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 1,
+      "commits": 1
+    }
+  },
+  "logsdx": {
+    "grade": {
+      "score": 5,
+      "stars": 0,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 13,
+      "commits": 13
+    }
+  },
+  "reframe": {
+    "grade": {
+      "score": 65,
+      "stars": 100,
+      "monthlyDownloads": 100,
+      "monthlyActivity": 0,
+      "commits": 0
+    }
+  },
+  "install-perfection": {
+    "grade": {
+      "score": 16,
+      "stars": 0,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 46,
+      "commits": 46
+    }
+  },
+  "fjsf": {
+    "grade": {
+      "score": 1,
+      "stars": 0,
+      "monthlyDownloads": 0,
+      "monthlyActivity": 2,
+      "commits": 2
+    }
+  },
+  "yaml-comment-generator": {
     "grade": {
       "score": 0,
       "stars": 0,
@@ -197,130 +368,31 @@
       "commits": 89
     }
   },
-  "developer-ci-benefits": {
+  "generate-clean-number": {
     "grade": {
-      "score": 1,
-      "stars": 3,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 0,
-      "commits": 0
-    }
-  },
-  "sassimple": {
-    "grade": {
-      "score": 8,
+      "score": 0,
       "stars": 1,
       "monthlyDownloads": 0,
-      "monthlyActivity": 21,
-      "commits": 21
-    }
-  },
-  "fast-brake": {
-    "grade": {
-      "score": 7,
-      "stars": 0,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 20,
-      "commits": 20
-    }
-  },
-  "install-perfection": {
-    "grade": {
-      "score": 16,
-      "stars": 0,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 46,
-      "commits": 46
-    }
-  },
-  "koa": {
-    "grade": {
-      "score": 100,
-      "stars": 100,
-      "monthlyDownloads": 100,
-      "monthlyActivity": 100,
-      "commits": 100
-    }
-  },
-  "codesandbox-cli-template": {
-    "grade": {
-      "score": 0,
-      "stars": 0,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 1,
-      "commits": 1
-    }
-  },
-  "yaml-comment-generator": {
-    "grade": {
-      "score": 0,
-      "stars": 0,
-      "monthlyDownloads": 0,
       "monthlyActivity": 0,
       "commits": 0
     }
   },
-  "fasthar": {
-    "grade": {
-      "score": 0,
-      "stars": 0,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 1,
-      "commits": 1
-    }
-  },
-  "macrustle": {
-    "grade": {
-      "score": 25,
-      "stars": 0,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 72,
-      "commits": 72
-    }
-  },
-  "md-page-to-json": {
-    "grade": {
-      "score": 4,
-      "stars": 0,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 11,
-      "commits": 11
-    }
-  },
-  "awesome-policy-tools": {
-    "grade": {
-      "score": 0,
-      "stars": 0,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 0,
-      "commits": 0
-    }
-  },
-  "envdx": {
-    "grade": {
-      "score": 0,
-      "stars": 0,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 1,
-      "commits": 1
-    }
-  },
-  "awesome-writing-tools": {
-    "grade": {
-      "score": 7,
-      "stars": 17,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 3,
-      "commits": 3
-    }
-  },
-  "common-utilities": {
+  "scrolldir": {
     "grade": {
       "score": 36,
+      "stars": 69,
+      "monthlyDownloads": 39,
+      "monthlyActivity": 0,
+      "commits": 0
+    }
+  },
+  "pk": {
+    "grade": {
+      "score": 11,
       "stars": 3,
       "monthlyDownloads": 0,
-      "monthlyActivity": 100,
-      "commits": 100
+      "monthlyActivity": 27,
+      "commits": 27
     }
   },
   "obsidian-gcal-sync": {
@@ -330,78 +402,6 @@
       "monthlyDownloads": 0,
       "monthlyActivity": 3,
       "commits": 3
-    }
-  },
-  "awesome-monorepo-utilities": {
-    "grade": {
-      "score": 0,
-      "stars": 1,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 0,
-      "commits": 0
-    }
-  },
-  "mousecase": {
-    "grade": {
-      "score": 1,
-      "stars": 3,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 0,
-      "commits": 0
-    }
-  },
-  "stdouttojson": {
-    "grade": {
-      "score": 27,
-      "stars": 1,
-      "monthlyDownloads": 4,
-      "monthlyActivity": 72,
-      "commits": 72
-    }
-  },
-  "datastructures": {
-    "grade": {
-      "score": 35,
-      "stars": 1,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 100,
-      "commits": 100
-    }
-  },
-  "merge-tsconfigs": {
-    "grade": {
-      "score": 12,
-      "stars": 0,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 33,
-      "commits": 33
-    }
-  },
-  "reframe": {
-    "grade": {
-      "score": 65,
-      "stars": 100,
-      "monthlyDownloads": 100,
-      "monthlyActivity": 0,
-      "commits": 0
-    }
-  },
-  "1ls": {
-    "grade": {
-      "score": 6,
-      "stars": 0,
-      "monthlyDownloads": 0,
-      "monthlyActivity": 17,
-      "commits": 17
-    }
-  },
-  "stickybits": {
-    "grade": {
-      "score": 65,
-      "stars": 100,
-      "monthlyDownloads": 100,
-      "monthlyActivity": 0,
-      "commits": 0
     }
   }
 }
